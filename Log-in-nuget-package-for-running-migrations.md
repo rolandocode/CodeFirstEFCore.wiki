@@ -1,4 +1,5 @@
 PM> add-migration "first migration"
+
 Build started...
 Build succeeded.
 To undo this action, use Remove-Migration.
